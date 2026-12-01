@@ -1,6 +1,6 @@
 # Maintainer: Felipe Ruhland <dev@feliperuhland.com>
 pkgname=lumo-bin
-pkgver=0.5.10
+pkgver=0.5.11
 pkgrel=1
 pkgdesc="Lumo: Proton's private AI assistant (official desktop client)"
 arch=('x86_64')
@@ -13,7 +13,7 @@ provides=('lumo')
 conflicts=('lumo')
 options=('!strip')
 source=("https://proton.me/download/lumo/linux/${pkgver}/Lumo_${pkgver}_amd64.deb")
-sha256sums=('eae61511dc298a2d9ceb3611179a3795496a62d6a97b5870a31d695011606262')
+sha256sums=('06e1f6f8115ea88d78d7d519c13af7fdaa4a6f87d97eafbe8c6781a149a01be0')
 
 package() {
   bsdtar -C "${srcdir}" -xf "${srcdir}/Lumo_${pkgver}_amd64.deb" data.tar.gz
